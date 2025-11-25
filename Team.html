@@ -1,0 +1,51 @@
+<!-- Team.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Team — 3D Artist</title>
+  <style>
+    body{margin:0;font-family:Inter, system-ui;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:#fff;padding:28px}
+    .wrap{max-width:1000px;margin:20px auto}
+    nav{display:flex;gap:12px;justify-content:center;margin-bottom:12px}
+    .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .member{background:rgba(255,255,255,0.03);padding:14px;border-radius:12px;text-align:center;transition:transform .2s}
+    .member img{width:120px;height:120px;border-radius:12px;object-fit:cover;margin-bottom:10px;transform:translateZ(0);transition:transform .4s}
+    .member:hover{transform:translateY(-8px)}
+    .member:hover img{transform:scale(1.05) translateY(-6px)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="Home.html">Home</a>
+      <a href="Portfolio.html">Portfolio</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+
+    <h1>Team</h1>
+    <p style="color:rgba(255,255,255,0.8)">Small, focused team — big results. Each member brings a strong specialty so projects stay nimble and high quality.</p>
+
+    <div class="team-grid">
+      <div class="member">
+        <img src="omomhi.jpg" alt="Team: Omomhi">
+        <h3>Omomhi — Lead Artist</h3>
+        <p style="color:rgba(255,255,255,0.8)">Concepting, lookdev, final lighting & art direction.</p>
+      </div>
+      <div class="member">
+        <img src="onchoo.jpg" alt="Team: Onchoo">
+        <h3>Onchoo — Technical Artist</h3>
+        <p style="color:rgba(255,255,255,0.8)">Shaders, optimization, engine integration and tools.</p>
+      </div>
+      <div class="member">
+        <img src="mannity.jpg" alt="Team: Mannity">
+        <h3>Mannity — Modeller</h3>
+        <p style="color:rgba(255,255,255,0.8)">Hard-surface and organic modelling specialist.</p>
+      </div>
+    </div>
+
+    <footer style="text-align:center;color:rgba(255,255,255,0.6);margin-top:20px">Want to grow the team for a large project? <a href="Contact.html" style="color:#6ee7b7">Let's talk</a></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!-- Portfolio.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfolio — 3D Artist</title>
+  <style>
+    body{margin:0;font-family:Inter, system-ui;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:#fff;padding:28px}
+    .wrap{max-width:1200px;margin:10px auto}
+    nav{display:flex;gap:12px;justify-content:center;margin-bottom:12px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .thumb{border-radius:12px;overflow:hidden;position:relative;cursor:pointer;transition:transform .24s,box-shadow .24s}
+    .thumb img{display:block;width:100%;height:220px;object-fit:cover;transition:transform .5s}
+    .thumb:hover{transform:translateY(-8px);box-shadow:0 28px 60px rgba(2,6,23,0.6)}
+    .thumb:hover img{transform:scale(1.06)}
+    .meta{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,0.45);padding:8px 10px;border-radius:8px;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="Home.html">Home</a>
+      <a href="Service.html">Services</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+
+    <h1>Portfolio</h1>
+    <p style="color:rgba(255,255,255,0.8)">A selection of recent work — click to view details or download source files on request.</p>
+
+    <div class="grid">
+      <div class="thumb"><img src="final.jpg" alt="Project 1"><div class="meta">Cinematic Render</div></div>
+      <div class="thumb"><img src="prodc.jpg" alt="Project 2"><div class="meta">Product Visual</div></div>
+      <div class="thumb"><img src="pedda.jpg" alt="Project 3"><div class="meta">Game Asset Pack</div></div>
+      <div class="thumb"><img src="bonis.jpg" alt="Project 4"><div class="meta">Environment Kit</div></div>
+      <div class="thumb"><img src="prod.jpg" alt="Project 5"><div class="meta">Material Study</div></div>
+      <div class="thumb"><img src="mannity.jpg" alt="Project 6"><div class="meta">Character Model</div></div>
+    </div>
+
+    <footer style="text-align:center;color:rgba(255,255,255,0.6);margin-top:18px">Want a walkthrough of the files and process? <a href="Contact.html" style="color:#6ee7b7">Book a review</a></footer>
+  </div>
+</body>
+</html>
+
+
+<!-- Contact.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — 3D Artist</title>
+  <style>
+    body{margin:0;font-family:Inter, system-ui;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:#fff;padding:28px}
+    .wrap{max-width:780px;margin:30px auto;background:rgba(255,255,255,0.02);padding:22px;border-radius:14px}
+    nav{display:flex;gap:12px;justify-content:center;margin-bottom:12px}
+    .field{display:flex;flex-direction:column;margin-bottom:12px}
+    input, textarea{padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:#fff}
+    label{font-weight:700;margin-bottom:6px}
+    .actions{display:flex;gap:12px;align-items:center}
+    .whatsapp{background:linear-gradient(90deg,#25D366,#128C7E);padding:10px 14px;border-radius:12px;color:#fff;text-decoration:none;font-weight:800;display:inline-flex;gap:8px;align-items:center}
+    .btn{background:transparent;border:1px solid rgba(255,255,255,0.14);padding:10px 14px;border-radius:12px;color:#fff;cursor:pointer}
+    .btn:hover{transform:translateY(-6px)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="Home.html">Home</a>
+      <a href="Portfolio.html">Portfolio</a>
+      <a href="Service.html">Services</a>
+    </nav>
